@@ -1,0 +1,9 @@
+# For fellowships
+title: "Statement of Purpose"
+has_school: false
+school: ""
+
+format:
+  html:
+    embed-resources: true
+    output-file: SOP.html

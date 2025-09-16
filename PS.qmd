@@ -1,0 +1,11 @@
+---
+title: "Personal Statement"
+format:
+    html:
+        embed-resources: true
+        output-file: Personal_Statement.html
+    typst:
+        output-file: Personal_Statement.pdf
+---
+
+Here is my statement about personal things.

@@ -1,0 +1,6 @@
+title: "PhD"
+school: "College2"
+
+format:
+  typst:
+    output-file: College2_Statement_of_Purpose.pdf

@@ -1,0 +1,10 @@
+project:
+  type: statement_of_purpose
+  output-dir: _out
+
+format:
+  typst:
+    fontsize: 12pt
+
+author: "The Bard"
+has_school: true

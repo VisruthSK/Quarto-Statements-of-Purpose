@@ -1,0 +1,9 @@
+title: "Statement of Purpose"
+version: 1.0.0
+quarto-required: ">=1.4"
+contributes:
+  project:
+    project:
+      type: default
+  shortcodes:
+    - sop_shortcodes.lua

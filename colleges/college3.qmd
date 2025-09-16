@@ -1,0 +1,1 @@
+College3 is ok. I've already submitted this application so once I put `submitted: true`, any changes to this section or the SOP won't get integrated.

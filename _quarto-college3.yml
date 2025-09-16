@@ -1,0 +1,7 @@
+title: "PhD"
+school: "College3"
+submitted: true
+
+format:
+  typst:
+    output-file: College3_Statement_of_Purpose.pdf
