@@ -6,6 +6,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 {{< profile-include >}}
 :::
 
-Here's some new stuff that college3 won't have. Whenever you want to reference the college name you should use the inline gated shortcode as you can see in the source of `SOP.qmd`.[ I really like {{< meta school >}}'s mascot.]{.content-visible when-meta="has_school"}
+Here's some new stuff that college3 won't have. Whenever you want to reference the college name you should use the inline gated shortcode as you can see in the source of `SOP.qmd`. [ I really like {{< meta school >}}'s mascot.]{.content-visible when-meta="has_school"}
 
 I really want a PhD.
